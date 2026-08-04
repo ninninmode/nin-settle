@@ -6,19 +6,20 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="정산">
 <title>모임 정산</title>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
 <style>
   :root{
     --ink:#1c1b1a; --sub:#6b6862; --faint:#9c9890;
     --line:#e5e1d8; --line2:#d6d1c5;
-    --paper:#f6f3ec; --card:#ffffff; --raise:#faf8f2;
-    --brand:#2f6f5e; --brand-bg:#e4f0ea; --brand-ink:#1d4a3f;
+    --paper:#f4faf8; --card:#ffffff; --raise:#eaf5f2;
+    --brand:#a4d2ca; --brand-bg:#e6f3f0; --brand-ink:#1f5b52; --brand-cta:#164a42;
     --warn:#b5462f; --warn-bg:#f7e9e4;
     --r:12px; --r2:9px;
   }
   *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
   html,body{margin:0;}
   body{
-    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
     background:var(--paper); color:var(--ink);
     line-height:1.5; padding-bottom:env(safe-area-inset-bottom);
     -webkit-text-size-adjust:100%;
@@ -34,7 +35,7 @@
     transition:transform .05s, background .15s;
   }
   .btn:active{transform:scale(.97);}
-  .btn.brand{background:var(--brand); border-color:var(--brand); color:#fff;}
+  .btn.brand{background:var(--brand); border-color:var(--brand); color:var(--brand-cta); font-weight:600;}
   .btn.ghost{background:transparent; border-color:transparent; color:var(--sub); padding:8px 10px;}
   .btn.sm{padding:7px 11px; font-size:13.5px;}
   .btn.wide{width:100%;}
@@ -58,7 +59,7 @@
   .mcard .body{flex:1; min-width:0;}
   .mcard .nm{font-size:16px; font-weight:600; letter-spacing:-.01em; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
   .mcard .meta{font-size:13px; color:var(--sub); margin-top:2px;}
-  .mcard .amt{font-size:16px; font-weight:600; color:var(--brand); white-space:nowrap;}
+  .mcard .amt{font-size:16px; font-weight:600; color:var(--brand-ink); white-space:nowrap;}
   .chev{color:var(--faint); font-size:18px;}
 
   .empty{text-align:center; color:var(--sub); padding:48px 20px; border:1px dashed var(--line2); border-radius:var(--r); background:var(--raise);}
@@ -86,12 +87,12 @@
   .addbox .g input:first-child{flex:2;}
   .addbox .g input:last-child{flex:1;}
 
-  .result{background:var(--brand-bg); border:1px solid #cfe4db; border-radius:var(--r); padding:16px;}
+  .result{background:var(--brand-bg); border:1px solid #cbe5df; border-radius:var(--r); padding:16px;}
   .rrow{display:flex; justify-content:space-between; align-items:baseline; padding:6px 0;}
   .rrow .lb{font-size:14px; color:var(--brand-ink);}
   .rrow .v{font-size:17px; font-weight:600; color:var(--brand-ink);}
   .rrow.big .v{font-size:22px; font-weight:700;}
-  .note{font-size:12.5px; color:var(--sub); margin-top:10px; padding-top:10px; border-top:1px solid #cfe4db; line-height:1.5;}
+  .note{font-size:12.5px; color:var(--sub); margin-top:10px; padding-top:10px; border-top:1px solid #cbe5df; line-height:1.5;}
 
   .hint{font-size:12.5px; color:var(--faint); margin:3px 2px 0; text-align:center;}
   .del-meet{margin-top:26px; text-align:center;}
