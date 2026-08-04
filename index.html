@@ -48,12 +48,11 @@
   input::placeholder{color:var(--faint);}
   label.fld{display:block; font-size:12.5px; color:var(--sub); margin:0 0 5px 2px; font-weight:500;}
 
-  /* ---- meeting list ---- */
+  /* meeting list */
   .mlist{display:flex; flex-direction:column; gap:10px;}
   .mcard{
     background:var(--card); border:1px solid var(--line); border-radius:var(--r);
-    padding:15px 16px; display:flex; align-items:center; gap:12px;
-    transition:transform .05s;
+    padding:15px 16px; display:flex; align-items:center; gap:12px; transition:transform .05s;
   }
   .mcard:active{transform:scale(.99);}
   .mcard .body{flex:1; min-width:0;}
@@ -62,63 +61,41 @@
   .mcard .amt{font-size:16px; font-weight:600; color:var(--brand); white-space:nowrap;}
   .chev{color:var(--faint); font-size:18px;}
 
-  .empty{
-    text-align:center; color:var(--sub); padding:48px 20px;
-    border:1px dashed var(--line2); border-radius:var(--r); background:var(--raise);
-  }
+  .empty{text-align:center; color:var(--sub); padding:48px 20px; border:1px dashed var(--line2); border-radius:var(--r); background:var(--raise);}
   .empty .big{font-size:16px; color:var(--ink); font-weight:600; margin-bottom:6px;}
 
-  /* ---- detail ---- */
+  /* detail */
   .sec{margin-top:22px;}
-  .sec-h{display:flex; align-items:center; margin:0 2px 10px; }
+  .sec-h{display:flex; align-items:center; margin:0 2px 10px;}
   .sec-h .t{font-size:13px; font-weight:600; color:var(--sub); letter-spacing:.02em;}
   .sec-h .sp{flex:1;}
 
-  .chip{
-    display:inline-flex; align-items:center; gap:6px;
-    background:var(--card); border:1px solid var(--line2); border-radius:999px;
-    padding:6px 10px 6px 12px; font-size:14px; margin:0 6px 6px 0;
-  }
-  .chip button{border:none; background:none; color:var(--faint); font-size:16px; line-height:1; padding:0 2px;}
-  .chiprow{display:flex; flex-wrap:wrap; margin-bottom:4px;}
-
-  .item{
-    background:var(--card); border:1px solid var(--line); border-radius:var(--r);
-    padding:13px 14px; margin-bottom:10px;
-  }
+  .item{background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:13px 14px; margin-bottom:10px;}
   .item .row1{display:flex; align-items:center; gap:10px;}
   .item .nm{flex:1; font-size:15.5px; font-weight:600; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
   .item .amt{font-size:15.5px; font-weight:600; white-space:nowrap;}
-  .item .who{font-size:13px; color:var(--sub); margin-top:6px;}
   .item .x{border:none; background:none; color:var(--faint); font-size:15px; padding:2px 4px;}
-  .item .peo{display:flex; flex-wrap:wrap; gap:6px; margin-top:10px;}
-  .pchk{
-    font-size:13px; padding:5px 11px; border-radius:999px; border:1px solid var(--line2);
-    background:var(--card); color:var(--sub); user-select:none;
-  }
-  .pchk.on{background:var(--brand-bg); border-color:var(--brand); color:var(--brand-ink); font-weight:500;}
-
-  /* ---- result ---- */
-  .result{
-    background:var(--brand-bg); border:1px solid #cfe4db; border-radius:var(--r);
-    padding:16px 16px 6px;
-  }
-  .rtot{display:flex; justify-content:space-between; align-items:baseline; margin-bottom:12px;}
-  .rtot .lb{font-size:13.5px; color:var(--brand-ink);}
-  .rtot .v{font-size:22px; font-weight:700; color:var(--brand-ink); letter-spacing:-.01em;}
-  .rrow{display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-top:1px solid #cfe4db;}
-  .rrow .nm{font-size:15px; color:var(--ink); font-weight:500;}
-  .rrow .v{font-size:16px; font-weight:600; color:var(--brand-ink);}
+  .item .calc{display:flex; align-items:center; gap:8px; margin-top:9px; padding-top:9px; border-top:1px dashed var(--line);}
+  .item .calc .lbl{font-size:13px; color:var(--sub);}
+  .item .calc input{width:64px; padding:7px 8px; font-size:15px; text-align:center;}
+  .item .calc .per{margin-left:auto; font-size:15px; font-weight:600; color:var(--brand-ink);}
+  .item .calc .per small{font-weight:400; color:var(--sub); font-size:12.5px;}
 
   .addbox{background:var(--raise); border:1px solid var(--line); border-radius:var(--r); padding:14px; margin-bottom:12px;}
   .addbox .g{display:flex; gap:8px; margin-top:10px;}
   .addbox .g input:first-child{flex:2;}
   .addbox .g input:last-child{flex:1;}
 
+  .result{background:var(--brand-bg); border:1px solid #cfe4db; border-radius:var(--r); padding:16px;}
+  .rrow{display:flex; justify-content:space-between; align-items:baseline; padding:6px 0;}
+  .rrow .lb{font-size:14px; color:var(--brand-ink);}
+  .rrow .v{font-size:17px; font-weight:600; color:var(--brand-ink);}
+  .rrow.big .v{font-size:22px; font-weight:700;}
+  .note{font-size:12.5px; color:var(--sub); margin-top:10px; padding-top:10px; border-top:1px solid #cfe4db; line-height:1.5;}
+
   .hint{font-size:12.5px; color:var(--faint); margin:3px 2px 0; text-align:center;}
   .del-meet{margin-top:26px; text-align:center;}
 
-  /* modal */
   .modal-bg{position:fixed; inset:0; background:rgba(28,27,26,.4); display:flex; align-items:flex-end; justify-content:center; z-index:50;}
   .modal{background:var(--card); border-radius:16px 16px 0 0; width:100%; max-width:560px; padding:20px 18px calc(20px + env(safe-area-inset-bottom));}
   @media(min-width:600px){.modal-bg{align-items:center;} .modal{border-radius:16px;}}
@@ -131,7 +108,7 @@
 
 <script>
 "use strict";
-const KEY = "settle_v1";
+const KEY = "settle_v2";
 const won = n => "₩" + Math.round(n).toLocaleString("ko-KR");
 const round10 = n => Math.round(n/10)*10;
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2,6);
@@ -141,94 +118,96 @@ let view = { screen:"list", id:null };
 
 function load(){
   try{ const r = JSON.parse(localStorage.getItem(KEY)); if(r && Array.isArray(r.meetings)) return r; }catch(e){}
+  // migrate from v1 if present
+  try{
+    const old = JSON.parse(localStorage.getItem("settle_v1"));
+    if(old && Array.isArray(old.meetings)){
+      const migrated = { meetings: old.meetings.map(m=>({
+        id:m.id, name:m.name,
+        items:(m.items||[]).map(it=>({ id:it.id, desc:it.desc, amt:it.amt, count:(it.who&&it.who.length)||0 }))
+      }))};
+      return migrated;
+    }
+  }catch(e){}
   return { meetings:[] };
 }
 function save(){ localStorage.setItem(KEY, JSON.stringify(db)); }
 function esc(s){ return (s||"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
-
 function meetingTotal(m){ return m.items.reduce((s,i)=>s+(+i.amt||0),0); }
 
-/* ---------- render ---------- */
+/* per-item settlement: base = round10(amt/count), treasurer covers remainder */
+function itemCalc(it){
+  const amt = +it.amt||0;
+  const c = +it.count||0;
+  if(c<=0) return null;
+  const base = round10(amt/c);
+  const treasurer = amt - base*(c-1); // exact remainder so sum == amt
+  return { base, treasurer, count:c };
+}
+
 function render(){
   const app = document.getElementById("app");
-  if(view.screen==="list") app.innerHTML = renderList();
-  else app.innerHTML = renderDetail();
+  app.innerHTML = (view.screen==="list") ? renderList() : renderDetail();
   bind();
 }
 
 function renderList(){
   const items = db.meetings.map(m=>{
     const t = meetingTotal(m);
-    const cnt = m.items.length;
     return `<div class="mcard" data-open="${m.id}">
       <div class="body">
         <div class="nm">${esc(m.name)}</div>
-        <div class="meta">${cnt}건 · 참여 ${m.people.length}명</div>
+        <div class="meta">${m.items.length}건</div>
       </div>
       <div class="amt">${won(t)}</div>
       <div class="chev">›</div>
     </div>`;
   }).join("");
-
   const list = db.meetings.length
     ? `<div class="mlist">${items}</div>`
     : `<div class="empty"><div class="big">아직 모임이 없어요</div>새 모임을 만들어 지출을 기록해보세요.</div>`;
-
   return `<div class="top"><h1>내 모임 정산</h1><div class="sp"></div></div>
     ${list}
-    <div style="margin-top:16px;">
-      <button class="btn brand wide" data-new>+ 새 모임 만들기</button>
-    </div>`;
+    <div style="margin-top:16px;"><button class="btn brand wide" data-new>+ 새 모임 만들기</button></div>`;
 }
 
 function renderDetail(){
   const m = db.meetings.find(x=>x.id===view.id);
   if(!m){ view.screen="list"; return renderList(); }
 
-  // people chips
-  const chips = m.people.map(p=>
-    `<span class="chip">${esc(p)}<button data-delp="${esc(p)}" aria-label="삭제">×</button></span>`
-  ).join("");
-
-  // items
   const itemsHtml = m.items.map(it=>{
-    const chosen = it.who || [];
-    const per = chosen.length ? round10((+it.amt||0)/chosen.length) : 0;
-    const peo = m.people.map(p=>{
-      const on = chosen.includes(p);
-      return `<span class="pchk ${on?"on":""}" data-toggle="${it.id}" data-p="${esc(p)}">${esc(p)}</span>`;
-    }).join("");
-    const whoLine = chosen.length
-      ? `참여 ${chosen.length}명 · 1인 ${won(per)}`
-      : `참여자를 선택하세요`;
+    const c = itemCalc(it);
+    const perHtml = c
+      ? `<span class="per">1인 ${won(c.base)}${c.treasurer!==c.base?` <small>· 총무 ${won(c.treasurer)}</small>`:""}</span>`
+      : `<span class="per" style="color:var(--faint);font-weight:400;font-size:13px">인원수 입력</span>`;
     return `<div class="item">
       <div class="row1">
         <div class="nm">${esc(it.desc)}</div>
         <div class="amt">${won(it.amt)}</div>
         <button class="x" data-delitem="${it.id}" aria-label="삭제">✕</button>
       </div>
-      <div class="who">${whoLine}</div>
-      ${m.people.length ? `<div class="peo">${peo}</div>` : ""}
+      <div class="calc">
+        <span class="lbl">인원</span>
+        <input type="number" inputmode="numeric" min="1" value="${it.count||""}" data-count="${it.id}" placeholder="명">
+        ${perHtml}
+      </div>
     </div>`;
   }).join("");
 
-  // settlement per person
-  const tally = {};
-  m.people.forEach(p=>tally[p]=0);
-  m.items.forEach(it=>{
-    const chosen = it.who||[];
-    if(!chosen.length) return;
-    const per = round10((+it.amt||0)/chosen.length);
-    chosen.forEach(p=>{ if(p in tally) tally[p]+=per; });
-  });
+  // summary: total + per-person sum for items that have a count
   const total = meetingTotal(m);
-  const resultRows = m.people.map(p=>
-    `<div class="rrow"><div class="nm">${esc(p)}</div><div class="v">${won(tally[p])}</div></div>`
-  ).join("");
+  let hasAnyCount = m.items.some(it=>(+it.count||0)>0);
+  let sumBase=0, sumTreasurer=0;
+  m.items.forEach(it=>{ const c=itemCalc(it); if(c){ sumBase+=c.base; sumTreasurer+=c.treasurer; } });
 
-  const peopleSection = m.people.length
-    ? `<div class="chiprow">${chips}</div>`
-    : "";
+  const summary = `<div class="result">
+      <div class="rrow big"><span class="lb">총 지출</span><span class="v">${won(total)}</span></div>
+      ${hasAnyCount ? `
+        <div class="rrow"><span class="lb">참여자 1인 합계</span><span class="v">${won(sumBase)}</span></div>
+        ${sumTreasurer!==sumBase ? `<div class="rrow"><span class="lb">총무 부담 합계</span><span class="v">${won(sumTreasurer)}</span></div>`:""}
+      ` : ""}
+      <div class="note">각 항목을 인원수로 나눠 <b>10원 단위 반올림</b>합니다. 나눠떨어지지 않는 끗전은 <b>총무가 부담</b>해요.${hasAnyCount?" ‘1인 합계’는 모든 항목에 참여한 사람 기준이에요.":""}</div>
+    </div>`;
 
   return `<div class="top">
       <button class="btn ghost" data-back>‹ 목록</button>
@@ -236,13 +215,6 @@ function renderDetail(){
       <button class="btn ghost sm" data-rename>이름수정</button>
     </div>
     <h1 style="margin:0 2px;">${esc(m.name)}</h1>
-
-    <div class="sec">
-      <div class="sec-h"><span class="t">참여자</span><div class="sp"></div>
-        <button class="btn sm" data-addp>+ 추가</button></div>
-      ${peopleSection}
-      ${!m.people.length ? `<div class="hint">참여자를 먼저 추가하면, 지출마다 누가 참여했는지 체크할 수 있어요.</div>` : ""}
-    </div>
 
     <div class="sec">
       <div class="sec-h"><span class="t">지출 내역</span></div>
@@ -258,12 +230,8 @@ function renderDetail(){
     </div>
 
     <div class="sec">
-      <div class="sec-h"><span class="t">정산 결과</span><div class="sp"></div>
-        <span style="font-size:12px;color:var(--faint)">10원 단위 반올림</span></div>
-      <div class="result">
-        <div class="rtot"><span class="lb">총 지출</span><span class="v">${won(total)}</span></div>
-        ${m.people.length ? resultRows : `<div class="hint" style="padding-bottom:10px">참여자를 추가하면 사람별 금액이 나옵니다.</div>`}
-      </div>
+      <div class="sec-h"><span class="t">정산 결과</span></div>
+      ${summary}
     </div>
 
     <div class="del-meet">
@@ -271,15 +239,14 @@ function renderDetail(){
     </div>`;
 }
 
-/* ---------- modal ---------- */
+/* modal helpers */
 function modal(html){
   const bg = document.createElement("div");
   bg.className="modal-bg";
   bg.innerHTML = `<div class="modal">${html}</div>`;
   bg.addEventListener("click", e=>{ if(e.target===bg) bg.remove(); });
   document.body.appendChild(bg);
-  const inp = bg.querySelector("input");
-  if(inp){ inp.focus(); }
+  const inp = bg.querySelector("input"); if(inp) inp.focus();
   return bg;
 }
 function askText(title, placeholder, cb, initial){
@@ -287,13 +254,12 @@ function askText(title, placeholder, cb, initial){
     <input id="m-in" type="text" placeholder="${placeholder}" value="${esc(initial||"")}">
     <div class="g"><button class="btn ghost wide" data-cancel>취소</button>
     <button class="btn brand wide" data-ok>확인</button></div>`);
-  const done = ()=>{ const v=bg.querySelector("#m-in").value.trim(); if(v){ cb(v); } bg.remove(); };
+  const done = ()=>{ const v=bg.querySelector("#m-in").value.trim(); if(v) cb(v); bg.remove(); };
   bg.querySelector("[data-ok]").onclick = done;
   bg.querySelector("[data-cancel]").onclick = ()=>bg.remove();
   bg.querySelector("#m-in").addEventListener("keydown", e=>{ if(e.key==="Enter") done(); });
 }
 
-/* ---------- bind ---------- */
 function bind(){
   const $ = s=>document.querySelector(s);
   const app = document.getElementById("app");
@@ -304,7 +270,7 @@ function bind(){
     });
     const nb = app.querySelector("[data-new]");
     if(nb) nb.onclick=()=>askText("새 모임 이름","예: 6월 마케팅팀 모임", name=>{
-      const m={id:uid(), name, people:[], items:[]};
+      const m={id:uid(), name, items:[]};
       db.meetings.unshift(m); save();
       view={screen:"detail", id:m.id}; render(); window.scrollTo(0,0);
     });
@@ -315,30 +281,14 @@ function bind(){
   if(!m) return;
 
   app.querySelector("[data-back]").onclick=()=>{ view={screen:"list",id:null}; render(); window.scrollTo(0,0); };
-
   app.querySelector("[data-rename]").onclick=()=>askText("모임 이름 수정","이름", name=>{ m.name=name; save(); render(); }, m.name);
-
-  const addp = app.querySelector("[data-addp]");
-  if(addp) addp.onclick=()=>askText("참여자 추가","이름", nm=>{
-    if(!m.people.includes(nm)){ m.people.push(nm); save(); render(); }
-  });
-
-  app.querySelectorAll("[data-delp]").forEach(b=>{
-    b.onclick=()=>{
-      const p=b.dataset.delp;
-      m.people = m.people.filter(x=>x!==p);
-      m.items.forEach(it=>{ if(it.who) it.who = it.who.filter(x=>x!==p); });
-      save(); render();
-    };
-  });
 
   const ai = app.querySelector("[data-additem]");
   if(ai) ai.onclick=()=>{
     const d = $("#i-desc").value.trim();
     const a = parseFloat($("#i-amt").value);
     if(!d || !a || a<=0) return;
-    // default: everyone participates
-    m.items.push({ id:uid(), desc:d, amt:Math.round(a), who:[...m.people] });
+    m.items.push({ id:uid(), desc:d, amt:Math.round(a), count:0 });
     save(); render();
   };
 
@@ -346,14 +296,14 @@ function bind(){
     b.onclick=()=>{ m.items = m.items.filter(i=>i.id!==b.dataset.delitem); save(); render(); };
   });
 
-  app.querySelectorAll("[data-toggle]").forEach(el=>{
-    el.onclick=()=>{
-      const it = m.items.find(i=>i.id===el.dataset.toggle);
-      const p = el.dataset.p;
-      it.who = it.who||[];
-      if(it.who.includes(p)) it.who = it.who.filter(x=>x!==p);
-      else it.who.push(p);
-      save(); render();
+  app.querySelectorAll("[data-count]").forEach(inp=>{
+    inp.oninput=()=>{
+      const it = m.items.find(i=>i.id===inp.dataset.count);
+      it.count = Math.max(0, parseInt(inp.value)||0);
+      save();
+      // update just this row's readout without full re-render (keeps keyboard focus)
+      updateRow(inp, it);
+      updateSummary(m);
     };
   });
 
@@ -368,6 +318,29 @@ function bind(){
       bg.remove(); view={screen:"list",id:null}; render(); window.scrollTo(0,0);
     };
   };
+}
+
+/* live update of a single item row's per-person readout (avoids losing focus) */
+function updateRow(inp, it){
+  const per = inp.parentElement.querySelector(".per");
+  const c = itemCalc(it);
+  if(!c){ per.style.color="var(--faint)"; per.style.fontWeight="400"; per.style.fontSize="13px"; per.textContent="인원수 입력"; return; }
+  per.style.color="var(--brand-ink)"; per.style.fontWeight="600"; per.style.fontSize="15px";
+  per.innerHTML = `1인 ${won(c.base)}${c.treasurer!==c.base?` <small>· 총무 ${won(c.treasurer)}</small>`:""}`;
+}
+function updateSummary(m){
+  const res = document.querySelector(".result"); if(!res) return;
+  const total = meetingTotal(m);
+  let hasAnyCount = m.items.some(it=>(+it.count||0)>0);
+  let sumBase=0, sumTreasurer=0;
+  m.items.forEach(it=>{ const c=itemCalc(it); if(c){ sumBase+=c.base; sumTreasurer+=c.treasurer; } });
+  res.innerHTML = `
+    <div class="rrow big"><span class="lb">총 지출</span><span class="v">${won(total)}</span></div>
+    ${hasAnyCount ? `
+      <div class="rrow"><span class="lb">참여자 1인 합계</span><span class="v">${won(sumBase)}</span></div>
+      ${sumTreasurer!==sumBase ? `<div class="rrow"><span class="lb">총무 부담 합계</span><span class="v">${won(sumTreasurer)}</span></div>`:""}
+    ` : ""}
+    <div class="note">각 항목을 인원수로 나눠 <b>10원 단위 반올림</b>합니다. 나눠떨어지지 않는 끗전은 <b>총무가 부담</b>해요.${hasAnyCount?" ‘1인 합계’는 모든 항목에 참여한 사람 기준이에요.":""}</div>`;
 }
 
 render();
